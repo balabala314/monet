@@ -1,0 +1,21 @@
+name: monet
+description: A command-line tool for generating Material 3 color schemes from seed colors and images.
+version: 1.1.0
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.14.0
+
+executables:
+  monet: monet
+
+dependencies:
+  args: ^2.7.0
+  image: ^4.13.1
+  io: ^1.1.0
+  libmonet: ^1.2.0
+  path: ^1.9.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
